@@ -106,7 +106,7 @@ a {
 .hero {
     height: 280px;
     background: linear-gradient(rgba(45, 30, 18, 0.45), rgba(45, 30, 18, 0.45)),
-                url('https://unsplash.com') center/cover no-repeat;
+                url('баннер.webp') center/cover no-repeat;
     display: grid;
     align-items: center;
     padding: 0 40px;
